@@ -2,17 +2,18 @@
 Вариант 1
 
 ## Задача 1
-Дано: \((X < 1) \vee \overline{(X > 4)} \vee (X > 3)\), при \(X = 1\)
 
-Решение:
+Дано: $(X < 1) \vee \overline{(X > 4)} \vee (X > 3)$, при $X = 1$.
 
-- \(X < 1 \Rightarrow 1 < 1 \Rightarrow\) ложь;
-- \(X > 4 \Rightarrow 1 > 4 \Rightarrow\) ложь;
-- \(\overline{(X > 4)} \Rightarrow\) истина;
-- \(X > 3 \Rightarrow 1 > 3 \Rightarrow\) ложь;
-- Ложь \(\vee\) истина \(\vee\) ложь = истина.
+**Решение:**
 
-Ответ: 1 истина
+- $X < 1 \Rightarrow 1 < 1 \Rightarrow \text{ложь}$;
+- $X > 4 \Rightarrow 1 > 4 \Rightarrow \text{ложь}$;
+- $\overline{(X > 4)} \Rightarrow \text{истина}$;
+- $X > 3 \Rightarrow 1 > 3 \Rightarrow \text{ложь}$;
+- $\text{ложь} \vee \text{истина} \vee \text{ложь} = \text{истина}$.
+
+**Ответ: 1 (истина).**
 
 Задание 2
 
