@@ -1,19 +1,16 @@
 ```
 Вариант 1
 
-## Задача 1
+Задание 1
 
-Дано: $(X < 1) \vee \overline{(X > 4)} \vee (X > 3)$, при $X = 1$.
+(X < 1) ∨ ¬(X > 4) ∨ (X > 3) при X = 1
 
-**Решение:**
+Решение
 
-- $X < 1 \Rightarrow 1 < 1 \Rightarrow \text{ложь}$;
-- $X > 4 \Rightarrow 1 > 4 \Rightarrow \text{ложь}$;
-- $\overline{(X > 4)} \Rightarrow \text{истина}$;
-- $X > 3 \Rightarrow 1 > 3 \Rightarrow \text{ложь}$;
-- $\text{ложь} \vee \text{истина} \vee \text{ложь} = \text{истина}$.
+(1 < 1) ∨ ¬(1 > 4) ∨ (1 > 3) = 0 ∨ ¬0 ∨ 0 = 0 ∨ 1 ∨ 0 g= 1
 
-**Ответ: 1 (истина).**
+Ответ 1
+
 
 Задание 2
 
